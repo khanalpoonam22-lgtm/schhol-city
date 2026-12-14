@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ragdoll City</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="menu-settings.css"><link rel="stylesheet" href="gta-ui.css"></head><body>
+<canvas id="c"></canvas>
+<button id="homeCall" type="button" onclick="homeCallGirlfriend()" hidden>♡ Call girlfriend</button>
+<div id="hud"><div id="cash">$0</div><div id="clock">5:40 PM</div><div id="bar"><div id="hp"></div></div><div id="stars"></div><div id="wep"></div><div id="kills"></div></div>
+<div id="msg"></div><div id="mis"></div><div id="zone"></div><div id="fpsCounter" aria-live="off" hidden>FPS --</div><div id="ph"></div><div id="pn"></div><button id="questBtn" type="button" onclick="openQuestLog()" hidden>/ QUESTS</button><button id="inventoryBtn" type="button" onclick="openInventory()" hidden>🎒 ITEMS · I</button>
+<div id="ov"><div><h1>RAGDOLL CITY</h1>
+<p>Cartoon chaos sandbox. Blow up cars, launch ragdolls, rob stores and the bank. Cops show up when your heat rises.</p>
+<p>Press <b>P</b> for your phone and call contacts for jobs. <b>F</b> steals/exits cars. <b>E</b> enters shops. <b>T</b> talks to people. <b>G</b> refuels. Finish 20 Old Ragdoll jobs to cross the bridge to Beach Ville.</p><p><b>WASD</b> move · <b>Shift</b> sprint · <b>Mouse</b> aim/fire · <b>I</b> inventory<br><b>1-8</b> select unlocked weapons · buy gear at VICE TOOL & ARMS<br>Hold <b>E</b> at a shop door to rob it · <b>M</b> big map · unlock <b>/</b> quest list after 20 missions</p>
+<div class="menu-actions"><button id="go" type="button">PLAY</button><button id="menuSettings" type="button" aria-expanded="false">SETTINGS</button></div><section id="menuSettingsPanel" hidden aria-label="Game settings"><button id="graphicsToggle" type="button">GRAPHICS · NEW</button><button id="fpsToggle" type="button">FPS COUNTER · OFF</button></section></div></div>
+<script type="module" src="app-loader.js"></script></body></html>

@@ -1,0 +1,28 @@
+/* Compact start-screen graphics and performance controls. */
+.menu-actions{display:flex;justify-content:center;gap:10px;align-items:center;margin-top:12px}
+#ov .menu-actions button{margin-top:0;padding:8px 24px;font-size:25px}
+#ov .menu-actions #menuSettings{background:linear-gradient(180deg,#525c6c,#303642);box-shadow:0 8px 20px #0007,inset 0 1px #ffffff33}
+#menuSettingsPanel{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:13px}
+#menuSettingsPanel[hidden]{display:none}
+#ov #menuSettingsPanel button{margin:0;padding:8px 12px;font:700 12px/1.2 var(--ui,system-ui,sans-serif);letter-spacing:.08em;border:1px solid #ffffff24;border-radius:4px;background:#1d242c;color:#f5e8d4;box-shadow:none}
+#ov #menuSettingsPanel button[aria-pressed="true"]{border-color:#62e6b1;color:#8df3c2;background:#132922}
+#ov>div{max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain}
+#fpsCounter{position:fixed;z-index:20;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);padding:5px 9px;border:1px solid #ffffff35;border-radius:4px;background:#080b10c9;color:#a5ffc4;font:700 12px/1 ui-monospace,monospace;letter-spacing:.05em;text-shadow:0 1px 4px #000;pointer-events:none}
+#fpsCounter[hidden]{display:none}
+@media(max-width:520px){#ov>div{padding:20px 18px!important}#ov h1{font-size:54px!important}.menu-actions{gap:7px}#ov .menu-actions button{padding:8px 17px;font-size:22px}}
+
+/* OG renderer keeps the original, compact HUD typography and green health meter. */
+body.og-mode #hud{left:12px;right:auto;top:calc(12px + env(safe-area-inset-top,0px));text-align:left;display:block;align-items:initial;gap:0;line-height:1.5}
+body.og-mode #cash{font:700 16px/1.5 system-ui,sans-serif;letter-spacing:normal;color:#fff;-webkit-text-stroke:0;paint-order:normal;text-shadow:0 2px 4px #000}
+body.og-mode #clock{font:400 13px/1.5 system-ui,sans-serif;letter-spacing:.5px;color:#e8f3ff;margin:1px 0 4px;opacity:.9;-webkit-text-stroke:0;paint-order:normal;text-shadow:0 2px 4px #000}
+body.og-mode #bar{display:block;width:160px;height:10px;background:#0008;border-radius:5px;overflow:hidden}
+body.og-mode #hp{height:100%;background:#3ddc61;width:100%}
+body.og-mode #stars{font:700 22px/1.5 system-ui,sans-serif;letter-spacing:2px;color:#ffd23f;min-height:0;-webkit-text-stroke:0;paint-order:normal;text-shadow:0 2px 4px #000}
+body.og-mode #stars i.on,body.og-mode #stars i.off{color:inherit;text-shadow:none;opacity:1}
+body.og-mode #stars i.off{opacity:.45}
+body.og-mode #stars em{font:700 13px system-ui,sans-serif;letter-spacing:normal;-webkit-text-stroke:0;paint-order:normal;text-shadow:0 2px 4px #000}
+body.og-mode #wep{font:700 16px/1.5 system-ui,sans-serif;letter-spacing:normal;text-transform:none;color:#fff;margin-top:0;max-width:none;-webkit-text-stroke:0;paint-order:normal;text-shadow:0 2px 4px #000}
+body.og-mode #kills{font:700 16px/1.5 system-ui,sans-serif;letter-spacing:normal;opacity:1;-webkit-text-stroke:0;paint-order:normal;text-shadow:0 2px 4px #000}
+body.og-mode #mis{left:auto;right:12px;top:calc(12px + env(safe-area-inset-top,0px));width:230px;padding:10px 12px;border:0;border-radius:10px;background:#000a;backdrop-filter:none;font:400 13px/1.4 system-ui,sans-serif;letter-spacing:normal;box-shadow:none}
+body.og-mode #mis b{display:inline;font:700 13px/1.4 system-ui,sans-serif;letter-spacing:normal;color:#ffd23f;margin:0}
+body.og-mode #msg{bottom:70px;font:800 20px/1.2 system-ui,sans-serif;letter-spacing:normal;-webkit-text-stroke:0;paint-order:normal;text-shadow:0 2px 6px #000}
